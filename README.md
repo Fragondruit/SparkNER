@@ -1,4 +1,5 @@
-# big-data-hw3
+# SparkNER
+### Real-time Named Entity Recognition App, Powered by Spark
 
 ### Architecture
 
