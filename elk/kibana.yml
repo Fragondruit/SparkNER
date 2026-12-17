@@ -1,0 +1,4 @@
+# Started by scripts/start_kibana.sh, which sets ES_HOSTS.
+server.port: 5601
+server.host: "localhost"
+elasticsearch.hosts: ["${ES_HOSTS}"]
